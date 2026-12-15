@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Turtle Cove",
+  "short_name": "Turtle Cove",
+  "description": "An underwater adventure through a living coral reef.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#05394c",
+  "theme_color": "#063c50",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src":"./turtle-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"./turtle-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./turtle-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
